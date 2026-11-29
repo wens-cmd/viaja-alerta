@@ -1,0 +1,169 @@
+{
+  "situations": [
+    {
+      "id": "rv1",
+      "moduleId": "m2",
+      "where": "Abordaje · 14:18 h",
+      "img": "https://images.unsplash.com/photo-1775264049146-084e182f1bbd?w=1000&fit=crop&auto=format&q=80",
+      "q": "El camión llega y varias personas se amontonan para subir. Al avanzar, quedas atrapado entre los pasajeros que empujan desde atrás y quienes intentan pagar. Llevas tu celular en el bolsillo trasero del pantalón. ¿Qué haces?",
+      "opts": [
+        {
+          "text": "Saco el celular del bolsillo y lo llevo en la mano, bien agarrado y con un ojo en la pantalla, para que nadie lo alcance.",
+          "good": false,
+          "consequence": "Con el celular a la vista, te conviertes en el objetivo. Un mensaje te distrae y bajas la mirada a la pantalla; en el apretón alguien se pega a tu costado y te lo saca de la mano. Hasta que ya estás arriba del camión no lo notas.",
+          "feedback": "Llevar el celular en la mano en medio de una multitud lo deja a la vista y sujeto solo con los dedos. En cuanto tu atención se va a la pantalla, es fácil que alguien lo saque sin que lo notes. Si vas a subir con prisa, guárdalo antes en un bolsillo cerrado."
+        },
+        {
+          "text": "Dejo pasar a quienes empujan, paso el celular a un bolsillo delantero cerrado y subo cuando haya espacio.",
+          "good": true,
+          "consequence": "Tardas unos segundos más y subes sin que nadie te haya rozado.",
+          "feedback": "La prisa es lo que necesitan quienes buscan bolsear. Esperar y reacomodar tus cosas fuera del apretón les quita la oportunidad."
+        },
+        {
+          "text": "Llevo la mochila al frente, apretada con los dos brazos, y dejo el celular donde está.",
+          "good": false,
+          "consequence": "La mochila va bien, pero el celular sigue en el bolsillo trasero. La persona de atrás lo saca en el empujón.",
+          "feedback": "Proteger una parte no sirve si dejas otra expuesta. Revisa dónde queda cada cosa, no solo la mochila."
+        },
+        {
+          "text": "Aprovecho un hueco y subo rápido; en cuanto estoy dentro paso el celular a un bolsillo delantero cerrado y llevo la mochila al frente.",
+          "good": false,
+          "consequence": "Cambiar el celular de bolsillo en pleno apretón le muestra a quien va pegado a ti dónde lo guardas. Con el pasillo lleno y sin espacio para moverte, te lo sacan del bolsillo nuevo antes de que llegues a tu lugar.",
+          "feedback": "Tener buenas ideas no basta si las haces en el momento y lugar equivocados. Reacomodar tus cosas dentro de la multitud te deja a la vista; hazlo antes de subir o espera a que haya espacio."
+        }
+      ]
+    },
+    {
+      "id": "rv2",
+      "moduleId": "m2",
+      "where": "Trayecto · 14:41 h",
+      "img": "https://images.unsplash.com/photo-1775264049146-084e182f1bbd?w=1000&fit=crop&auto=format&q=80",
+      "q": "Ya vas de pie en el pasillo del camión. Traes la mochila en la espalda y tu celular en el compartimento exterior, el que se abre fácil con un solo cierre. El camión frena y arranca varias veces y la gente se mueve a tu alrededor. ¿Qué haces?",
+      "opts": [
+        {
+          "text": "Dejo el celular en el compartimento exterior y llevo una mano al hombro para sentir si alguien toca la mochila.",
+          "good": false,
+          "consequence": "Sientes el roce del camión, pero no distingues un empujón de un tirón. En un frenón alguien abre el cierre exterior por detrás y saca el celular sin que lo notes.",
+          "feedback": "Confiar en que lo sentirás no es resguardo. Un compartimento exterior se abre en segundos y el movimiento del camión tapa el roce."
+        },
+        {
+          "text": "Paso el celular al bolsillo trasero del pantalón, donde lo siento pegado a mí.",
+          "good": false,
+          "consequence": "Sentirlo pegado te da confianza, pero el bolsillo trasero queda justo frente a quien va detrás. En el siguiente frenón te lo sacan.",
+          "feedback": "El bolsillo trasero es una de las zonas de mayor riesgo: queda fuera de tu vista y al alcance de otros."
+        },
+        {
+          "text": "Paso el celular a un bolsillo delantero cerrado y llevo la mochila al frente, con el compartimento exterior hacia mí.",
+          "good": true,
+          "consequence": "El celular queda fuera de la vista y la mochila donde la ves. Nadie puede abrir nada sin que lo notes.",
+          "feedback": "Resguardar bien es doble: el celular en un lugar cerrado y de difícil acceso, y la mochila a la vista, no a tus espaldas."
+        },
+        {
+          "text": "Paso el celular al bolsillo lateral de la mochila, bien cerrado, y la dejo en la espalda.",
+          "good": false,
+          "consequence": "Queda un poco más escondido, pero tú no ves tu mochila. En un frenón alguien abre el bolsillo lateral por detrás y saca el celular.",
+          "feedback": "Cualquier bolsillo de la mochila queda a tus espaldas, donde no ves quién lo abre. Mejor llévalo en un bolsillo delantero cerrado."
+        }
+      ]
+    },
+    {
+      "id": "rv3",
+      "moduleId": "m2",
+      "where": "Trayecto · 15:05 h",
+      "img": "https://images.unsplash.com/photo-1775264049146-084e182f1bbd?w=1000&fit=crop&auto=format&q=80",
+      "q": "Hace frío y llevas la chamarra abierta. Tu celular está en el bolsillo exterior, el de afuera, visible para quien pasa a tu lado. El camión va lleno y hay gente de pie muy cerca de ti. ¿Qué haces?",
+      "opts": [
+        {
+          "text": "Cierro la chamarra y paso el celular a un bolsillo interior o delantero con cierre.",
+          "good": true,
+          "consequence": "Tu chamarra cubre el bolsillo y nadie ve dónde llevas el celular. Viajas sin exponerlo.",
+          "feedback": "Un bolsillo exterior deja el celular a la vista y al alcance. Cerrar la prenda y guardarlo en un bolsillo interior reduce las oportunidades."
+        },
+        {
+          "text": "Dejo el celular en el bolsillo exterior, pero meto la mano en el bolsillo para sujetarlo.",
+          "good": false,
+          "consequence": "La mano dentro del bolsillo marca justo dónde está el celular. Cuando la sacas para agarrarte, alguien que ya lo ubicó lo toma.",
+          "feedback": "Sujetarlo con la mano no lo protege: señala dónde está y te deja con una sola mano libre."
+        },
+        {
+          "text": "Paso el celular al bolsillo trasero del pantalón, donde lo siento más seguro.",
+          "good": false,
+          "consequence": "Con la chamarra abierta, el bolsillo trasero queda justo frente a quien va detrás de ti. En un frenón alguien lo saca sin que lo sientas.",
+          "feedback": "El bolsillo trasero es la zona más expuesta: no lo ves ni lo notas. Mejor un bolsillo interior o delantero con cierre."
+        },
+        {
+          "text": "Paso el celular a un bolsillo interior de la chamarra, pero la dejo abierta porque hace calor.",
+          "good": false,
+          "consequence": "El celular está mejor guardado, pero con la chamarra abierta el bolsillo interior queda al alcance de la mano de quien va a tu lado.",
+          "feedback": "Un bolsillo interior solo protege si la prenda está cerrada. Si hace calor, usa un bolsillo delantero del pantalón con cierre."
+        }
+      ]
+    },
+    {
+      "id": "rv4",
+      "moduleId": "m2",
+      "where": "Trayecto · 15:20 h",
+      "img": "https://images.unsplash.com/photo-1775264049146-084e182f1bbd?w=1000&fit=crop&auto=format&q=80",
+      "q": "Vienes cansado de clases, sentado junto al pasillo, y vas viendo un video en el celular. El autobús se llena y alguien se queda de pie junto a tu asiento. Traes el celular en la mano. ¿Qué haces?",
+      "opts": [
+        {
+          "text": "Sigo viendo el video, con el celular agarrado con las dos manos.",
+          "good": false,
+          "consequence": "Tu atención está en la pantalla. En un frenón, quien va de pie junto a ti se inclina como para sostenerse y te arrebata el celular.",
+          "feedback": "Ir concentrado en la pantalla te vuelve un blanco fácil. Mejor guardarlo antes de que alguien se acerque."
+        },
+        {
+          "text": "Apago la pantalla y guardo el celular en un bolsillo delantero cerrado, del lado de la ventana.",
+          "good": true,
+          "consequence": "Sin celular a la vista, nadie te ubica como blanco. Viajas tranquilo y lo sacas cuando bajes o el camión se vacíe.",
+          "feedback": "Sentado, lo que importa es el lado: la ventana queda lejos del alcance de los demás. Guardarlo cerrado evita que te lo arrebaten."
+        },
+        {
+          "text": "Lo dejo sobre mi pierna del lado del pasillo para mirarlo de reojo.",
+          "good": false,
+          "consequence": "A la vista y al alcance de quien va de pie, con un movimiento rápido te lo quitan al pasar.",
+          "feedback": "Dejarlo a la vista del lado del pasillo es una invitación. Guárdalo en un bolsillo cerrado, del lado de la ventana."
+        },
+        {
+          "text": "Lo guardo en el bolsillo de la chamarra del lado del pasillo y me recargo en la ventana.",
+          "good": false,
+          "consequence": "Está guardado, pero del lado del pasillo, junto a la persona de pie. Con un jalón discreto lo sacan de tu chamarra.",
+          "feedback": "Guardarlo no basta si el lado queda al alcance. En un asiento de pasillo, cámbialo al bolsillo del lado de la ventana."
+        }
+      ]
+    },
+    {
+      "id": "rv5",
+      "moduleId": "m2",
+      "where": "Descenso · 15:40 h",
+      "img": "https://images.unsplash.com/photo-1775264049146-084e182f1bbd?w=1000&fit=crop&auto=format&q=80",
+      "q": "Estás por llegar a tu parada. Ya te levantaste y vas hacia la puerta, entre varias personas que también van a bajar. Traes la mochila en la espalda y el celular en el bolsillo trasero del pantalón. ¿Qué haces?",
+      "opts": [
+        {
+          "text": "Dejo todo como está y me agarro del pasamanos con una mano; solo son unos segundos.",
+          "good": false,
+          "consequence": "En el empujón de la puerta el bolsillo trasero queda justo frente a la persona de atrás. Al bajar notas que ya no lo traes.",
+          "feedback": "Que sea poco tiempo no lo hace menos riesgoso: el descenso es el momento de mayor aglomeración."
+        },
+        {
+          "text": "Pongo una mano sobre el bolsillo trasero para cubrirlo y bajo con la otra mano en el pasamanos.",
+          "good": false,
+          "consequence": "Cubres el bolsillo, pero con esa mano ocupada pierdes el equilibrio en el escalón. Alguien aprovecha el tropiezo y te saca el celular del bolsillo trasero.",
+          "feedback": "Cubrir el bolsillo con la mano limita tus movimientos y no lo protege. El celular debe cambiar de lugar."
+        },
+        {
+          "text": "Paso el celular a un bolsillo delantero cerrado, llevo la mochila al frente y bajo sin prisa, cuando haya espacio.",
+          "good": true,
+          "consequence": "Bajas con las manos libres y con tus cosas a la vista. Nadie tiene acceso a nada sin que lo notes.",
+          "feedback": "Bajar es un momento de aglomeración. Resguardar antes de llegar a la puerta, con la mochila al frente, quita las oportunidades."
+        },
+        {
+          "text": "Dejo el celular en el bolsillo trasero y me amarro la chamarra a la cintura para taparlo.",
+          "good": false,
+          "consequence": "La chamarra tapa la vista, pero no impide la mano: en el apretón de la puerta alguien la levanta y saca el celular.",
+          "feedback": "Tapar un bolsillo no es resguardarlo. Pasa el celular a un bolsillo delantero cerrado."
+        }
+      ]
+    }
+  ]
+}
